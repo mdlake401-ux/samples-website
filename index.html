@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="পাইটু ৪২০ — সহজ ও ব্যবহারবান্ধব ওয়েবসাইট">
+  <title>পাইটু ৪২০ | হোম</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo">পাইটু <span>৪২০</span></a>
+  <div class="controls">
+    <select id="lang-switcher" class="control-select" onchange="changeLanguage(this.value)">
+      <option value="bn">🇧🇩 বাংলা</option><option value="en">🇺🇸 English</option>
+    </select>
+    <select id="theme-switcher" class="control-select" onchange="changeTheme(this.value)">
+      <option value="dark">🌙 ডার্ক</option><option value="light">☀️ লাইট</option><option value="royal">👑 রয়্যাল</option>
+    </select>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="মেনু">☰</button>
+  </div>
+  <nav id="main-nav">
+    <a href="index.html" class="active">হোম</a>
+    <a href="tools.html">টুলস</a>
+    <a href="#about">সম্পর্কে</a>
+    <a href="#contact">যোগাযোগ</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="domain-pills"><span class="pill">বাংলা ওয়েবসাইট</span><span class="pill">মোবাইল-ফ্রেন্ডলি</span></div>
+    <h1>স্বাগতম <span>পাইটু ৪২০</span>-এ</h1>
+    <p>এক জায়গায় প্রয়োজনীয় টুলস, নোটবুক এবং সহজ হিসাবের সুবিধা। মোবাইল ও কম্পিউটার—দুই জায়গাতেই ব্যবহার করুন।</p>
+    <div class="btn-group">
+      <a class="btn btn-primary" href="tools.html">টুলস ব্যবহার করুন</a>
+      <a class="btn btn-secondary" href="#about">আরও জানুন</a>
+    </div>
+  </section>
+  <section class="container" id="about">
+    <div class="grid">
+      <article class="card"><div class="card-icon">🧮</div><h3>স্মার্ট ক্যালকুলেটর</h3><p>দৈনন্দিন যোগ, বিয়োগ, গুণ, ভাগ ও শতকরা হিসাব করুন।</p><a class="btn btn-primary" href="tools.html">খুলুন</a></article>
+      <article class="card"><div class="card-icon">📓</div><h3>পার্সোনাল নোটবুক</h3><p>নিজের নোট লিখে এই ব্রাউজারেই সংরক্ষণ করুন।</p><a class="btn btn-primary" href="tools.html">খুলুন</a></article>
+      <article class="card"><div class="card-icon">🎨</div><h3>থিম পরিবর্তন</h3><p>ডার্ক, লাইট ও রয়্যাল—তিনটি রঙের থিম থেকে বেছে নিন।</p><a class="btn btn-secondary" href="tools.html">দেখুন</a></article>
+    </div>
+  </section>
+  <section class="container" id="contact">
+    <div class="important-box"><h2>যোগাযোগ</h2><p>এই অংশে পরে আপনার ইমেইল, ফোন নম্বর বা যোগাযোগের ফর্ম যোগ করা যাবে।</p></div>
+  </section>
+</main>
+<footer><p>© ২০২৬ <strong>পাইটু ৪২০</strong> • সর্বস্বত্ব সংরক্ষিত</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
